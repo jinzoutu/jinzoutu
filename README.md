@@ -8,7 +8,7 @@
 
 ### ⭐ Featured
 
-#### [QuipJot](https://quipjot.vercel.app) · [Website](https://quipjot.vercel.app) · [Download](https://github.com/jinzoutu/quipjot-releases/releases)
+#### [QuipJot](https://www.quipjot.com) · [Website](https://www.quipjot.com) · [Download](https://github.com/jinzoutu/quipjot-releases/releases)
 
 A multilingual language-learning app. Select or box any content on your Mac to translate it and save new words, then review them on your iPhone.
 多语言学习应用：在 Mac 上划选或框选任意内容即可翻译并收藏生词，再到 iPhone 上复习。

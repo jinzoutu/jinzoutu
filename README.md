@@ -13,6 +13,11 @@
 A multilingual language-learning app. Select or box any content on your Mac to translate it and save new words, then review them on your iPhone.
 多语言学习应用：在 Mac 上划选或框选任意内容即可翻译并收藏生词，再到 iPhone 上复习。
 
+#### [草台搭子 DAZI](https://diy.jinzoutu.com/) · [Try it](https://diy.jinzoutu.com/)
+
+An AI designer for DIY aluminum-extrusion furniture. Describe what you want in one sentence (a coffee cart, a floor-to-ceiling cat tree, a pegboard desk, a wardrobe…) and get a 3D design with a bill of materials and price estimate. Circle anything on the model to revise it, then follow the parts list, shopping keywords and assembly guide.
+DIY 铝型材 AI 设计网站：一句话描述想做的家具，AI 出 3D 方案、算好用料和价格；不满意直接在模型上圈出来改，最后照着清单买、照着教程装。
+
 #### [zero-distance · 资讯零距离](https://github.com/jinzoutu/zero-distance)
 
 Real-time news monitor for event-driven crypto trading. Tweets from 23 key accounts (X API), Binance / OKX / Bybit listing & delisting announcements, and crypto + Fed / SEC news flow into one live React feed, with keyword highlights and sound alerts, plus instant Telegram push.
